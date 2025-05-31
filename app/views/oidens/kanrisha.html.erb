@@ -1,0 +1,13 @@
+<div class="reservation-list">
+  <% @oidens.each do |oiden| %>
+    <div class="reservation-item">
+      <p><strong>電話番号:</strong> <%= oiden.tell %></p>
+      <p><strong>氏名:</strong> <%= oiden.body %></p>
+      
+      <p><strong>予約日時:</strong> <%= oiden.reserved_at.strftime("%Y-%m-%d %H:%M") if oiden.reserved_at %></p>
+      <p><strong>その他:</strong> <%= oiden.others %></p>
+
+        </div>
+    <hr>
+  <% end %>
+</div>

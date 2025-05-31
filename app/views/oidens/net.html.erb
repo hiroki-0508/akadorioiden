@@ -1,0 +1,24 @@
+
+<%= form_with model: @oiden, url: akadorioiden_reservation_path, local: true do |f| %>
+    <div class="field">
+      <%= f.label :電話番号 %>
+      <%= f.text_field :tell, :size => 140 %></p>
+
+      <%= f.label :氏名 %>
+      <%= f.text_field :body, :size => 140 %></p>
+
+      <%= f.label :人数 %>
+      <%= f.number_field :integer, min: 1, :size => 140 %></p>
+
+      <%= f.label :予約日時 %>
+      <%= f.datetime_select :reserved_at, minute_step: 15, start_hour: 17, end_hour: 22, start_year: 2025, end_year: 2025, :size => 140 %></p>
+
+      <%= f.label :その他 %>
+      <%= f.text_field :others, :size => 140 %></p>   
+      
+      
+    </div>
+<%= f.submit "予約する" %>
+<%= link_to "戻る", akadorioiden_path %>
+  <% end %>
+  
