@@ -42,7 +42,7 @@ Rails.application.routes.draw do
 
 
 
-  root 'hello#index'
+  
   root 'oidens#index'
   # Defines the root path route ("/")
   # root "posts#index"
