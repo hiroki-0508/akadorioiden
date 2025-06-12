@@ -5,10 +5,70 @@
     <title>三河赤鶏おいでん</title>
     <link rel="stylesheet" type="text/css" href="oiden.scss">
   </head>
-  <body>
-     <h1><span class= "example">こんにちは</span></h1>
-    <%= link_to 'コース', :controller => "oidens", :action => "course" %>
-    <%= link_to '予約', :controller => "oidens", :action => "reservation" %>
-    <%= link_to 'メニュー', :controller => "oidens", :action => "menu" %>
+  <body class="dark-background">
+    <header class="site-header">
+      
+
+        <div class="header-logo">
+          <%= image_tag "header_name.png", alt: "店名ロゴ" %>
+        </div>
+
+        <div class="nav-links">
+          <%= link_to 'コース', controller: "oidens", action: "course" %>
+          <%= link_to '予約', controller: "oidens", action: "reservation" %>
+          <%= link_to 'メニュー', controller: "oidens", action: "menu" %>
+        </div>
+
+    </header>
+
+    <main>
+    <hr style="border: 1px solid #fff;">
+      <div class="body-grill">
+        <%= image_tag "header_grill.png", alt: "焼肉" %>
+      </div>
+          – 串を刺さない焼き鳥と鍋料理 –</br>
+      「三河赤鶏おいでん」は、豊橋駅徒歩30秒。串を刺さない焼き鳥「鶏焼肉」と「水炊き鍋」の専門店です。
+      地元業者から毎日届く新鮮な鶏を職人が丁寧に捌き、焼き鳥、お鍋、各鶏料理とお楽しみ頂けます。
+      「鶏カルビ」や「ソリレス」といった他ではお目にかかれない希少部位を取り揃えております。
+      <div class="body-niku">
+        <%= image_tag "body_niku.png", alt: "生肉の写真" %>
+      </div>
+
+            厳選した銘柄鶏を鶏焼肉で愉しむ!</br>
+      厳選した「三河赤鶏」や「錦爽どり」、「奥三河どり」の三河地方の銘柄鶏を網焼きの焼肉ｽﾀｲﾙで愉しむ鶏焼肉。
+      鮮度の良い鶏を仕入れているのでｼﾝﾌﾟﾙな焼肉でも鶏の旨みや違いが愉しめます。
+      せせりやももなどの定番な部位は勿論、希少部位もご用意しております。
+      様々な味付けでご提供致しますので、今宵は存分に銘柄鶏をお愉しみ下さい。
+
+      <div class="body-nabe">
+        <%= image_tag "body_nabe.png", alt: "水炊き" %>
+      </div>
+
+            最後の一滴まで旨い!名物水炊きや鍋
+      こだわりのスープは、何時間も煮込んだ鶏ガラスープがベース。コクがありながらも後味あっさり、
+      まずはスープからお愉しみ下さい。その中に銘柄鶏や野菜を入れて一緒に頂くと、スープの旨味と銘柄鶏の相性抜群です!
+      自家製の鶏塩だれを適量かけてお召し上がりください。〆には雑炊がベスト!鶏から出た旨味を余すことなくご堪能できます。
+
+      <div class="body-seat">
+        <%= image_tag "body_seat.png", alt: "店内" %>
+      </div>
+            豊橋駅目の前、駅フロントにある三河赤鶏おいでんは、カジュアルながらも洗練された雰囲気で、
+      古家を改装した趣のある落ち着く店内。掘りごたつ席や個室、大宴会場を完備し、最大40名様までの宴会にも対応。
+      各種宴会に最適な焼き鳥、鶏料理、お鍋などご用意しております。宴会、接待にぜひご利用下さい。
+    </main>
+
+    <footer>
+      アクセス
+      <hr style="border: 1px solid #fff;">
+      TEL      0532-52-8866
+      <hr style="border: 1px solid #fff;">
+      営業時間17:00～24:00(料理L.O. 23:00 ドリンクL.O.23:30)
+      <hr style="border: 1px solid #fff;">
+      定休日12/31,1/1
+      <hr style="border: 1px solid #fff;">
+      〒440-0888</br>
+      愛知県豊橋市駅前大通1-4
+    </footer>
+
   </body>
 </html>

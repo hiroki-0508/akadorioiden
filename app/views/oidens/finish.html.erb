@@ -1,2 +1,25 @@
-予約が完了しました</p>
-<%= link_to "戻る", akadorioiden_path %>
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>finish</title>
+        <link rel="stylesheet" type="text/css" href="oiden.scss">
+        <div class="hamburger-menu">
+            <input type="checkbox" id="menu-btn-check">
+            <label for="menu-btn-check" class="menu-btn"><span></span></label>
+
+            <div class="menu-content">
+                <ul>
+                    <li>
+                        <%= link_to "トップページ", akadorioiden_path %>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </head>
+    <body class="dark-background">
+        予約が完了しました</p>
+        <%= link_to "トップページ", akadorioiden_path %>
+    </body>
+</html>

@@ -1,3 +1,288 @@
- .example {
-    color: red;
+body.dark-background {
+  background-color: #000;
+  color: #fff;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/*予約フォーム*/
+.reservation-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  min-height: 100vh;
+}
+
+.reservation-form-container form {
+  width: 500px;
+  background-color: #1a1a1a;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.field label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 5px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: 10px;
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.field .datetime-select { 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.field .datetime-select select {
+  flex: none;
+  width: auto;
+  padding: 8px;
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 6px;
+}
+
+
+.submit-button {
+  background-color: #28a745;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.submit-button:hover {
+  background-color: #218838;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #aaa;
+  text-decoration: underline;
+}
+
+.back-link:hover {
+  color: #fff;
+}
+
+/* 白色リンクにする（通常・ホバー・訪問済み） */
+a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+a:hover {
+  color: #ccc;
+}
+
+/* ナビゲーションリンクを右上に固定配置 */
+.nav-links {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+/*ハンバーガー*/
+.menu-btn {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  height: 60px;
+  width: 60px;
+  justify-content: center;
+  align-items: center;
+  z-index: 90;
+  background-color: #3584bb;
+}
+.menu-btn span,
+.menu-btn span:before,
+.menu-btn span:after {
+  content: '';
+  display: block;
+  height: 3px;
+  width: 25px;
+  border-radius: 3px;
+  background-color: #ffffff;
+  position: absolute;
+}
+.menu-btn span:before {
+  bottom: 8px;
+}
+.menu-btn span:after {
+  top: 8px;
+}
+
+#menu-btn-check:checked ~ .menu-btn span {
+  background-color: rgba(255, 255, 255, 0);/*メニューオープン時は真ん中の線を透明にする*/
+}
+#menu-btn-check:checked ~ .menu-btn span::before {
+  bottom: 0;
+  transform: rotate(45deg);
+}
+#menu-btn-check:checked ~ .menu-btn span::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+#menu-btn-check {
+  display: none;
+}
+
+.menu-content {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+  background-color: #3584bb;
+}
+.menu-content ul {
+  padding: 70px 10px 0;
+}
+.menu-content ul li {
+  border-bottom: solid 1px #ffffff;
+  list-style: none;
+}
+.menu-content ul li a {
+  display: block;
+  width: 100%;
+  font-size: 15px;
+  box-sizing: border-box;
+  color:#ffffff;
+  text-decoration: none;
+  padding: 9px 15px 10px 0;
+  position: relative;
+}
+.menu-content ul li a::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-top: solid 2px #ffffff;
+  border-right: solid 2px #ffffff;
+  transform: rotate(45deg);
+  position: absolute;
+  right: 11px;
+  top: 16px;
+}
+
+.menu-content {
+  width: 20%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  right: -20%; /* ← left → right に変更して画面外へ配置 */
+  left: auto;   /* ← これを追加して left 無効化 */
+  z-index: 80;
+  background-color: #3584bb;
+  transition: all 0.5s ease;
+}
+
+#menu-btn-check:checked ~ .menu-content {
+  right: 0; /* ← 表示時に画面内にスライドイン */
+}
+
+/*トップページ画像*/
+
+/*リンク*/
+.title {
+  color: white;
+  font-size: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.nav-links {
+  position: fixed;
+  top: 0;
+  right: 20px;
+  z-index: 100;
+  display: flex;
+  gap: 20px;
+  height: 120px;
+  align-items: center;     /* 縦中央に揃える */
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 2.5rem;      /* 読みやすく調整 */
+  padding: 0 10px;        /* 左右の余白 */
+  line-height: 1;         /* テキスト行高さ調整 */
+  position: relative;
+}
+
+/* 縦線の区切り */
+.nav-links a:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -10px; /* 調整してね */
+  top: 10%;
+  height: 80%;
+  width: 1px;
+  background-color: #ccc;
+}
+
+.nav-links a:hover {
+  color: #ccc;
+}
+
+/*お店ロゴ*/
+.header-logo {
+  position: fixed;  /* 画面に固定 */
+  top: 0px;        /* 上から20px */
+  left: 5px;       /* 左から20px */
+  z-index: 100;     /* ナビリンクと同じか上に */
+}
+
+.header-logo img {
+  height: 120px;    /* ← お好みの高さに調整 */
+  width: auto;     /* 縦横比を保つために横幅は自動 */
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+/* 全体を囲む黒い帯のヘッダー */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120px; /* ロゴの高さに合わせて */
+  background-color: black;
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* ヘッダーの下に隠れないように余白を作る */
+body {
+  padding-top: 120px; /* .site-header の高さと同じに */
 }

@@ -1,3 +1,87 @@
-コースの画面</p>
-<%= link_to '予約はこちらから', :controllers => "oidens", :action => "reservation" %></p>
-<%= link_to "戻る", akadorioiden_path %>
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>course</title>
+        <link rel="stylesheet" type="text/css" href="oiden.scss">
+        <div class="hamburger-menu">
+            <input type="checkbox" id="menu-btn-check">
+            <label for="menu-btn-check" class="menu-btn"><span></span></label>
+
+            <div class="menu-content">
+                <ul>
+                    <li>
+                        <%= link_to "トップページ", akadorioiden_path %>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </head>
+    <body class="dark-background">
+        
+        <header>
+        </header>
+
+        <main>
+            <div class="body-nabe">
+            <%= image_tag "body_nabe.png", alt: "水炊き" %>
+            </div>
+            【ご宴会】おいでん鶏焼肉＋水炊きコース[120分飲み放題]5,940円(税込み)<br>
+            コース内容（全9品）
+            ●前菜もの●
+            ・大根サラダ
+            ●焼きもの●
+            ・錦爽鶏のささみ山葵
+            ・錦爽鶏のセセリ塩焼き
+            ・奥三河鶏のはらみタレ焼き
+            ・本日の厳選三河赤鶏の味噌焼き
+            ●揚げ物●
+            ・錦爽鶏の唐揚げ葱ソース
+            ●鍋もの●
+            ・おいでん名物 水炊き
+            ●〆もの●
+            ・水炊き 〆の雑炊
+            ●甘味●
+            ・デザート
+            <%= link_to '予約はこちらから', :controllers => "oidens", :action => "reservation" %>
+
+            <div class="body-nabe">
+            <%= image_tag "body_nabe.png", alt: "水炊き" %>
+            </div>
+            【ご宴会】おいでん鶏焼肉＋水炊きコース[120分飲み放題]6,930円(税込み)<br>
+            コース内容（全11品）
+            ●前菜もの●
+            ・鶏ささみのバンバンジー
+            ●焼きもの●
+            ・自家製げんこつつくね
+            ・錦爽鶏のせせり 塩焼き
+            ・おいでんハラミタレ焼き
+            ・三河赤鶏のタレ焼き
+            ・本日の厳選三河赤鶏の味噌焼き
+            ・奥三河鶏のハラミ辛味噌焼き
+            ●揚物●
+            ・錦爽鶏の唐揚げ葱ソース
+            ●鍋●
+            ・名物 水炊き
+            ●〆もの●
+            ・水炊き 〆の雑炊
+            ●甘味●
+            ・デザート
+            <%= link_to '予約はこちらから', :controllers => "oidens", :action => "reservation" %>
+            飲み放題メニュー
+            ハイボール	・ハイボール・コーラハイボール・発酵レモンハイボール・美酢ザクロハイボール・美酢マスカットハイボール
+            サワー・チューハイ	・発酵レモンサワー・レモンサワー ・瀬戸内はちみつレモンサワー・美酢ザクロサワー・美酢マスカットサワー・ウーロンハイ ・静岡かやまえんの濃い緑茶ハイ・ジャスミンハイ
+            ワイン・ワインカクテル	・グラスワイン赤 ・グラスワイン白
+            リキュールカクテル	・ファジーネーブル ・ピーチウーロン ・カシスソーダ ・カシスウーロン ・カシスオレンジ
+            焼酎	・芋焼酎 ・麦焼酎
+            果実酒	・紀州南高梅酒・ライチ酒・ブルーベリー酒
+            ビール	モルツ瓶ビール
+            ノンアルコールカクテル	・発酵レモンスカッシュ瀬戸内ウーロンハニーレモン・瀬戸内ジャスミンハニーレモン
+            ソフトドリンク	・烏龍茶 ・静岡かやまえんの濃い緑茶・ジャスミン茶 ・カルピス・カルピスソーダ ・オレンジジュース ・アップルジュース・コーラ
+        </main>
+
+        <footer>
+        </footer>
+    </body>
+</html>
