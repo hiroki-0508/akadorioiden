@@ -2,24 +2,50 @@
 <html lang="ja">
     <head>
         <meta charset="utf-8">
-        <title>menu</title>
+        <title>メニュー</title>
         <link rel="stylesheet" type="text/css" href="oiden.scss">
-        <div class="hamburger-menu">
-            <input type="checkbox" id="menu-btn-check">
-            <label for="menu-btn-check" class="menu-btn"><span></span></label>
-
-            <div class="menu-content">
-                <ul>
-                    <li>
-                        <%= link_to "トップページ", akadorioiden_path %>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
+        
     </head>
     <body class="dark-background">
-        メニュー一覧</p>
-       
+        <header class="site-header">
+            
+
+            <div class="header-logo">
+                <%= image_tag "header_name.png", alt: "店名ロゴ" %>
+            </div>
+
+            <div class="nav-links">
+                <%= link_to 'トップページ', controller: "oidens", action: "index" %>
+                <%= link_to 'コース', controller: "oidens", action: "course" %>
+                <%= link_to '予約', controller: "oidens", action: "reservation" %>
+                <%= link_to 'メニュー', controller: "oidens", action: "menu" %>
+            </div>
+
+        </header>
+
+        <main>
+            <div class="space">
+
+                <div class="menu-nabe">
+                        <%= image_tag "menu_nabe.png" %>
+                    <div class="menu-nabe-content">
+
+                        <div class="menu-nabe-text">
+                            <p>名物　水炊き</p>
+                        </div>
+            
+                        <div class="menu-price">
+                            ＜1人前＞1,749円(税込)<br>
+                            ＊2人前より承ります
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-title">
+                    <p>水炊き追加</p>
+                </div>
+                   
+            </div>
+        </main>
     </body>
 </html>

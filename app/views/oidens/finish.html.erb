@@ -2,24 +2,35 @@
 <html lang="ja">
     <head>
         <meta charset="utf-8">
-        <title>finish</title>
+        <title>予約完了</title>
         <link rel="stylesheet" type="text/css" href="oiden.scss">
-        <div class="hamburger-menu">
-            <input type="checkbox" id="menu-btn-check">
-            <label for="menu-btn-check" class="menu-btn"><span></span></label>
-
-            <div class="menu-content">
-                <ul>
-                    <li>
-                        <%= link_to "トップページ", akadorioiden_path %>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
     </head>
     <body class="dark-background">
-        予約が完了しました</p>
-        <%= link_to "トップページ", akadorioiden_path %>
+        <header class="site-header">
+        
+            <div class="header-logo">
+                <%= image_tag "header_name.png", alt: "店名ロゴ" %>
+            </div>
+
+            <div class="nav-links">
+                <%= link_to 'トップページ', controller: "oidens", action: "index" %>
+                <%= link_to 'コース', controller: "oidens", action: "course" %>
+                <%= link_to '予約', controller: "oidens", action: "reservation" %>
+                <%= link_to 'メニュー', controller: "oidens", action: "menu" %>
+            </div>
+
+        </header>
+
+        <main>
+            <div class="finish">
+                
+                    <div class="space">
+                        <div class="finish-text">
+                            予約が完了しました!<br>
+                            当日のご来店をお待ちしております!!
+                        </div>
+                    </div>
+            </div>
+        </main>
     </body>
 </html>

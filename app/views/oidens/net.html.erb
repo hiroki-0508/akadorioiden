@@ -1,53 +1,60 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-  <meta charset="utf-8">
-  <title>form</title>
-  <%= stylesheet_link_tag "application", media: "all" %>
-  <div class="hamburger-menu">
-            <input type="checkbox" id="menu-btn-check">
-            <label for="menu-btn-check" class="menu-btn"><span></span></label>
+  <head>
+    <meta charset="utf-8">
+    <title>予約フォーム</title>
+    <%= stylesheet_link_tag "application", media: "all" %>
+  </head>
 
-            <div class="menu-content">
-                <ul>
-                    <li>
-                        <%= link_to "トップページ", akadorioiden_path %>
-                    </li>
-                </ul>
+  <body class="dark-background">
+    <div class="space">
+      <header class="site-header">
+              
+
+        <div class="header-logo">
+          <%= image_tag "header_name.png", alt: "店名ロゴ" %>
+        </div>
+
+        <div class="nav-links">
+          <%= link_to 'トップページ', controller: "oidens", action: "index" %>
+          <%= link_to 'コース', controller: "oidens", action: "course" %>
+          <%= link_to '予約', controller: "oidens", action: "reservation" %>
+          <%= link_to 'メニュー', controller: "oidens", action: "menu" %>
+        </div>
+
+      </header>
+
+      <main>
+        <div class="reservation-form-container">
+          <%= form_with model: @oiden, url: akadorioiden_reservation_path, local: true do |f| %>
+            <div class="field">
+              <%= f.label :電話番号 %>
+              <%= f.text_field :tell %>
+
+              <%= f.label :氏名 %>
+              <%= f.text_field :body %>
+
+              <%= f.label :人数 %>
+              <%= f.number_field :integer, min: 1 %>
+
+              <%= f.label :予約日時 %>
+              <div class="datetime-select">
+                <%= f.datetime_select :reserved_at, 
+                                minute_step: 15,
+                                start_hour: 17, 
+                                end_hour: 22, 
+                                start_year: 2025, 
+                                end_year: 2025 %>
+              </div>
+
+              <%= f.label :その他 %>
+              <%= f.text_area :others, rows: 5, cols: 60 %>
             </div>
 
+            <%= f.submit "予約する", class: "submit-button" %>
+          <% end %>
         </div>
-</head>
-<body class="dark-background">
-  <div class="reservation-form-container">
-    <%= form_with model: @oiden, url: akadorioiden_reservation_path, local: true do |f| %>
-      <div class="field">
-        <%= f.label :電話番号 %>
-        <%= f.text_field :tell %>
-
-        <%= f.label :氏名 %>
-        <%= f.text_field :body %>
-
-        <%= f.label :人数 %>
-        <%= f.number_field :integer, min: 1 %>
-
-        <%= f.label :予約日時 %>
-        <div class="datetime-select">
-        <%= f.datetime_select :reserved_at, 
-                        minute_step: 15,
-                        start_hour: 17, 
-                        end_hour: 22, 
-                        start_year: 2025, 
-                        end_year: 2025 %>
-        </div>
-
-        <%= f.label :その他 %>
-        <%= f.text_area :others, rows: 5, cols: 60 %>
-      </div>
-
-      <%= f.submit "予約する", class: "submit-button" %>
-    
-    <% end %>
-  </div>
-</body>
+      </main>
+    </div>
+  </body>
 </html>

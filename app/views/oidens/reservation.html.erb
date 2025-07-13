@@ -2,26 +2,39 @@
 <html lang="ja">
     <head>
         <meta charset="utf-8">
-        <title>reservation</title>
+        <title>予約方法</title>
         <link rel="stylesheet" type="text/css" href="oiden.scss">
-        <div class="hamburger-menu">
-            <input type="checkbox" id="menu-btn-check">
-            <label for="menu-btn-check" class="menu-btn"><span></span></label>
-
-            <div class="menu-content">
-                <ul>
-                    <li>
-                        <%= link_to "トップページ", akadorioiden_path %>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
+        
     </head>
     <body class="dark-background">
-        
-        <%= link_to 'ネットから予約', akadorioiden_net_path %></p>
-        電話で予約</p>
-        
+        <div class="space">
+            <header class="site-header">
+                
+                <div class="header-logo">
+                    <%= image_tag "header_name.png", alt: "店名ロゴ" %>
+                </div>
+
+                <div class="nav-links">
+                    <%= link_to 'トップページ', controller: "oidens", action: "index" %>
+                    <%= link_to 'コース', controller: "oidens", action: "course" %>
+                    <%= link_to '予約', controller: "oidens", action: "reservation" %>
+                    <%= link_to 'メニュー', controller: "oidens", action: "menu" %>
+                </div>
+
+            </header>
+
+            <main>
+                <div class="reservation-text">
+                    <div class="reservation-option">
+                        <%= link_to 'ネットから予約', akadorioiden_net_path, class: "reservation-link" %>
+                    </div>
+
+                    <span class="reservation-label">
+                        電話で予約：<br>
+                        <a href="tel:0123456789" class="reservation-link">012-345-6789</a>
+                    </span>
+                </div>
+            </main>
+        </div>
     </body>
 </html>
